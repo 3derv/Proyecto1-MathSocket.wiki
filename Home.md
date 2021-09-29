@@ -121,4 +121,6 @@ Esta función es, como su nombre lo indica, para verificar que el valor ingresad
 ### Restringir los eventos de entrada de texto 
 Para esto se crea una lista de e Keyevent (eventos de teclado) el cual tiene la función handle que recibe un evento de teclado (la tecla pulsada), esta crea una variable booleana llamada noEscribir en falsa, si no Escribir es verdadera, al evento sele aplica el método consume () que desecha el evento. Entra en una condicional, si el carácter escrito no es un número entre 0 y 9, no es la tecla de borrado ni es el símbolo de resta entonces entra en el primer condicional, mientras la tecla que produce ese evento se mantenga pulsada, ese evento mantendrá noEscribir en verdadero, por lo cual no se escribirá en txtRespuesta, cuando se deja de presionar esa tecla noEscribir cambia a falso y se mantiene esperando otro evento
 
-
+# Problemas encontrados en forma de bugs
+En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
+en lo que es funcionalidad del juego está perfectamente, no hay problemas a la hora de ejecuralo en ningún momento, lo mas cercano a un error es qu en la pantalla de espera, cuando sólo hay un jugador en esta y se pulsa listo, el próximo jugador en entrar no tendrá conexión con el primero, por lo cual hay que tener cierto cuidado en esta pantalla para evitar este problema.
